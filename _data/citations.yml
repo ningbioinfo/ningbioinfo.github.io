@@ -1,6 +1,6 @@
 metadata:
-  last_updated: '2026-11-23'
-  total_citations: 563
+  last_updated: '2026-11-30'
+  total_citations: 567
   hindex: 11
   i10index: 12
 papers:
@@ -9,11 +9,11 @@ papers:
     title: Transient naive reprogramming corrects hiPS cells functionally and epigenetically
     year: '2023'
   EiG5GBEAAAAJ:UebtZRa9Y70C:
-    citations: 103
+    citations: 105
     title: 'standR: spatial transcriptomic analysis for GeoMx DSP data'
     year: '2024'
   EiG5GBEAAAAJ:WF5omc3nYNoC:
-    citations: 62
+    citations: 63
     title: Library size confounds biology in spatial transcriptomics data
     year: '2024'
   EiG5GBEAAAAJ:kNdYIx-mwKoC:
@@ -56,7 +56,7 @@ papers:
     citations: 12
     title: 'hoodscanR: profiling single-cell neighborhoods in spatial transcriptomics
       data'
-    year: '2024'
+    year: '2026'
   EiG5GBEAAAAJ:UeHWp8X0CEIC:
     citations: 10
     title: '3DFAACTS-SNP: using regulatory T cell-specific epigenomics data to uncover
@@ -97,16 +97,16 @@ papers:
     title: 'cellNexus: Quality control, annotation, aggregation and analytical layers
       for the Human Cell Atlas data'
     year: '2026'
+  EiG5GBEAAAAJ:KlAtU1dfN6UC:
+    citations: 2
+    title: Preserving tissue structure through density-based spatial analysis with
+      scider
+    year: '2025'
   EiG5GBEAAAAJ:YOwf2qJgpHMC:
     citations: 1
     title: Graph-based RNA structural representation reveals determinants of subcellular
       localization
     year: '2026'
-  EiG5GBEAAAAJ:KlAtU1dfN6UC:
-    citations: 1
-    title: Preserving tissue structure through density-based spatial analysis with
-      scider
-    year: '2025'
   EiG5GBEAAAAJ:5nxA0vEk-isC:
     citations: 1
     title: Spatial profiling of the tumor microenvironment in head and neck squamous
