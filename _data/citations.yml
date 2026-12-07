@@ -1,23 +1,23 @@
 metadata:
-  last_updated: '2026-11-30'
-  total_citations: 567
+  last_updated: '2026-12-07'
+  total_citations: 572
   hindex: 11
   i10index: 12
 papers:
   EiG5GBEAAAAJ:Se3iqnhoufwC:
-    citations: 111
+    citations: 112
     title: Transient naive reprogramming corrects hiPS cells functionally and epigenetically
     year: '2023'
   EiG5GBEAAAAJ:UebtZRa9Y70C:
-    citations: 105
+    citations: 106
     title: 'standR: spatial transcriptomic analysis for GeoMx DSP data'
     year: '2024'
   EiG5GBEAAAAJ:WF5omc3nYNoC:
-    citations: 63
+    citations: 65
     title: Library size confounds biology in spatial transcriptomics data
     year: '2024'
   EiG5GBEAAAAJ:kNdYIx-mwKoC:
-    citations: 47
+    citations: 48
     title: 'Spatial dynamics of tertiary lymphoid aggregates in head and neck cancer:
       insights into immunotherapy response'
     year: '2024'
@@ -145,11 +145,6 @@ papers:
     title: Spatial profiling of pediatric rhabdomyosarcoma to elucidate their immunosuppressive
       tumor microenvironment
     year: '2024'
-  EiG5GBEAAAAJ:LkGwnXOMwfcC:
-    citations: 0
-    title: 'standR: a Bioconductor package for analysing transcriptomic Nanostring
-      GeoMx DSP data'
-    year: '2023'
   EiG5GBEAAAAJ:W7OEmFMy1HYC:
     citations: 0
     title: 923 Deep single-cell, proteogenomic insights from SARS-CoV-2 infected lung
