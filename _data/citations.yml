@@ -1,11 +1,11 @@
 metadata:
-  last_updated: '2026-12-07'
-  total_citations: 572
+  last_updated: '2026-12-14'
+  total_citations: 576
   hindex: 11
   i10index: 12
 papers:
   EiG5GBEAAAAJ:Se3iqnhoufwC:
-    citations: 112
+    citations: 113
     title: Transient naive reprogramming corrects hiPS cells functionally and epigenetically
     year: '2023'
   EiG5GBEAAAAJ:UebtZRa9Y70C:
@@ -17,7 +17,7 @@ papers:
     title: Library size confounds biology in spatial transcriptomics data
     year: '2024'
   EiG5GBEAAAAJ:kNdYIx-mwKoC:
-    citations: 48
+    citations: 50
     title: 'Spatial dynamics of tertiary lymphoid aggregates in head and neck cancer:
       insights into immunotherapy response'
     year: '2024'
@@ -27,7 +27,7 @@ papers:
       DNA Damage
     year: '2023'
   EiG5GBEAAAAJ:eQOLeE2rZwMC:
-    citations: 41
+    citations: 42
     title: Compartmentalized spatial profiling of the tumor microenvironment in head
       and neck squamous cell carcinoma identifies immune checkpoint molecules and
       tumor necrosis factor …
